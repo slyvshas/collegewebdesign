@@ -1,0 +1,51 @@
+{
+  "name": "Techspire Cultural Hub",
+  "short_name": "Techspire",
+  "description": "Discover exciting cultural events, festivals, and campus activities at Techspire College",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#3b82f6",
+  "theme_color": "#ef4444",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/img/techspire.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/img/techspire.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["education", "lifestyle", "social"],
+  "shortcuts": [
+    {
+      "name": "Events",
+      "short_name": "Events",
+      "description": "View upcoming cultural events",
+      "url": "/events.html",
+      "icons": [{"src": "assets/img/events.svg", "sizes": "96x96"}]
+    },
+    {
+      "name": "Gallery",
+      "short_name": "Gallery",
+      "description": "Browse event photos",
+      "url": "/gallery.html",
+      "icons": [{"src": "assets/img/gallery-1.svg", "sizes": "96x96"}]
+    },
+    {
+      "name": "Register",
+      "short_name": "Register",
+      "description": "Join cultural events",
+      "url": "/join.html",
+      "icons": [{"src": "assets/img/hero.svg", "sizes": "96x96"}]
+    }
+  ],
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr"
+}

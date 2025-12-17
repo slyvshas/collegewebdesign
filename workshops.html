@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Cultural Programs • Campus Events & Cultural Hub</title>
+  <meta name="description" content="Explore our diverse cultural programs, workshops, festivals, and educational activities that celebrate creativity and tradition."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  
+<nav>
+  <div class="container navbar">
+    <div class="nav-brand"><span class="logo"></span> <span>Campus Events & Culture</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="">About</a>
+      
+      <div class="dropdown">
+        <a href="events.html" class="dropdown-toggle">Events <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="events.html">All Events</a>
+          <a href="events.html#music">🎵 Music Events</a>
+          <a href="events.html#dance">💃 Dance Shows</a>
+          <a href="events.html#theatre">🎭 Theatre</a>
+          <a href="events.html#art">🎨 Art Exhibitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="workshops.html" class="dropdown-toggle active">Programs <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Cultural Programs</a>
+          <a href="resources.html">Festivals</a>
+          <a href="workshops.html#workshops">Workshops</a>
+          <a href="workshops.html#competitions">Competitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="gallery.html" class="dropdown-toggle">Media <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="gallery.html">Photo Gallery</a>
+          <a href="blog.html">News & Updates</a>
+          <a href="press.html">Press Coverage</a>
+        </div>
+      </div>
+      
+      <a href="team.html" class="">Organizers</a>
+      <a href="join.html" class="">Register</a>
+      <a href="contact.html" class="">Contact</a>
+    </div>
+    <div style="display:flex;gap:.5rem">
+      <button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+  <main class="container">
+    
+<div class="card card-gradient fade-in" style="margin-bottom: 2rem; text-align: center;">
+  <h1>🎨 Cultural Programs & Creative Workshops</h1>
+  <p style="font-size: 1.1rem; color: var(--muted);">Discover your creative potential through our diverse range of cultural programs, artistic workshops, and skill-building activities</p>
+</div>
+
+<section>
+  <h2 id="workshops">🛠️ Creative Workshops</h2>
+  <div class="grid grid-3" style="margin-top: 1.5rem;">
+    <div class="card" data-filterable data-tags="art painting drawing creative" style="background: linear-gradient(135deg, rgba(34,197,94,0.05), rgba(74,222,128,0.05)); border-left: 4px solid #22c55e;">
+      <h3>🎨 Painting & Drawing</h3>
+      <p>Learn traditional and contemporary painting techniques. From watercolors to acrylics, oil painting to digital art.</p>
+      <div class="badge" style="background: rgba(34,197,94,0.1); color: #22c55e;">Beginner Friendly</div>
+      <div style="margin-top: 1rem;">
+        <strong>Schedule:</strong> Tuesdays & Thursdays, 6:00 PM<br>
+        <strong>Duration:</strong> 8 weeks<br>
+        <strong>Cost:</strong> $45 (materials included)
+      </div>
+    </div>
+    
+    <div class="card" data-filterable data-tags="music guitar piano vocals" style="background: linear-gradient(135deg, rgba(59,130,246,0.05), rgba(147,197,253,0.05)); border-left: 4px solid #3b82f6;">
+      <h3>🎵 Music Production</h3>
+      <p>Create your own music using professional software. Learn composition, recording, mixing, and mastering techniques.</p>
+      <div class="badge" style="background: rgba(59,130,246,0.1); color: #3b82f6;">All Levels</div>
+      <div style="margin-top: 1rem;">
+        <strong>Schedule:</strong> Saturdays, 2:00 PM<br>
+        <strong>Duration:</strong> 10 weeks<br>
+        <strong>Cost:</strong> $60 (software access included)
+      </div>
+    </div>
+    
+    <div class="card" data-filterable data-tags="dance contemporary ballet hip-hop" style="background: linear-gradient(135deg, rgba(236,72,153,0.05), rgba(251,207,232,0.05)); border-left: 4px solid #ec4899;">
+      <h3>💃 Dance Fundamentals</h3>
+      <p>Master various dance styles including contemporary, jazz, hip-hop, and traditional cultural dances from around the world.</p>
+      <div class="badge" style="background: rgba(236,72,153,0.1); color: #ec4899;">No Experience Required</div>
+      <div style="margin-top: 1rem;">
+        <strong>Schedule:</strong> Mondays & Wednesdays, 7:00 PM<br>
+        <strong>Duration:</strong> 6 weeks<br>
+        <strong>Cost:</strong> $35
+      </div>
+    </div>
+    
+    <div class="card" data-filterable data-tags="theatre acting drama performance" style="background: linear-gradient(135deg, rgba(168,85,247,0.05), rgba(196,181,253,0.05)); border-left: 4px solid #a855f7;">
+      <h3>🎭 Acting & Theatre</h3>
+      <p>Develop performance skills through method acting, improvisation, stage presence, and character development exercises.</p>
+      <div class="badge" style="background: rgba(168,85,247,0.1); color: #a855f7;">Intermediate</div>
+      <div style="margin-top: 1rem;">
+        <strong>Schedule:</strong> Fridays, 6:30 PM<br>
+        <strong>Duration:</strong> 12 weeks<br>
+        <strong>Cost:</strong> $50
+      </div>
+    </div>
+    
+    <div class="card" data-filterable data-tags="photography visual arts digital" style="background: linear-gradient(135deg, rgba(245,158,11,0.05), rgba(251,191,36,0.05)); border-left: 4px solid #f59e0b;">
+      <h3>📸 Photography & Visual Arts</h3>
+      <p>Master the art of photography and visual storytelling. Learn composition, lighting, editing, and portfolio development.</p>
+      <div class="badge" style="background: rgba(245,158,11,0.1); color: #f59e0b;">All Levels</div>
+      <div style="margin-top: 1rem;">
+        <strong>Schedule:</strong> Sundays, 1:00 PM<br>
+        <strong>Duration:</strong> 8 weeks<br>
+        <strong>Cost:</strong> $55 (equipment provided)
+      </div>
+    </div>
+    
+    <div class="card" data-filterable data-tags="crafts traditional cultural diy" style="background: linear-gradient(135deg, rgba(6,182,212,0.05), rgba(103,232,249,0.05)); border-left: 4px solid #06b6d4;">
+      <h3>✂️ Traditional Crafts</h3>
+      <p>Explore traditional arts and crafts from various cultures including pottery, weaving, origami, and jewelry making.</p>
+      <div class="badge" style="background: rgba(6,182,212,0.1); color: #06b6d4;">Family Friendly</div>
+      <div style="margin-top: 1rem;">
+        <strong>Schedule:</strong> Saturdays, 10:00 AM<br>
+        <strong>Duration:</strong> 6 weeks<br>
+        <strong>Cost:</strong> $40 (all materials included)
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="margin-top: 3rem;">
+  <h2 id="competitions">🏆 Cultural Competitions</h2>
+  <div class="grid grid-2" style="margin-top: 1.5rem;">
+    <div class="card card-gradient">
+      <h3>🎪 Annual Talent Showcase</h3>
+      <p>Our biggest competition of the year! Students compete in multiple categories for cash prizes, trophies, and performance opportunities.</p>
+      
+      <h4 style="margin-top: 1.5rem;">Competition Categories:</h4>
+      <div class="grid grid-2" style="gap: 0.75rem; margin-top: 1rem;">
+        <div style="padding: 0.75rem; background: rgba(59,130,246,0.05); border-radius: 8px; border-left: 3px solid #3b82f6;">
+          <strong>🎵 Musical Performance</strong><br>
+          <span style="color: var(--muted); font-size: 0.9rem;">Solo, duo, or band performances</span>
+        </div>
+        <div style="padding: 0.75rem; background: rgba(236,72,153,0.05); border-radius: 8px; border-left: 3px solid #ec4899;">
+          <strong>💃 Dance Performance</strong><br>
+          <span style="color: var(--muted); font-size: 0.9rem;">Any style, solo or group</span>
+        </div>
+        <div style="padding: 0.75rem; background: rgba(168,85,247,0.05); border-radius: 8px; border-left: 3px solid #a855f7;">
+          <strong>🎭 Dramatic Arts</strong><br>
+          <span style="color: var(--muted); font-size: 0.9rem;">Monologues, scenes, spoken word</span>
+        </div>
+        <div style="padding: 0.75rem; background: rgba(245,158,11,0.05); border-radius: 8px; border-left: 3px solid #f59e0b;">
+          <strong>🎨 Visual Arts</strong><br>
+          <span style="color: var(--muted); font-size: 0.9rem;">Paintings, sculptures, digital art</span>
+        </div>
+      </div>
+      
+      <div class="alert" style="margin-top: 1.5rem;">
+        <h4>🏆 Prizes & Recognition</h4>
+        <ul style="margin: 0.5rem 0; padding-left: 1.2rem;">
+          <li>Grand Prize: $1,000 + Recording/Exhibition opportunity</li>
+          <li>Category Winners: $300 each + Certificate</li>
+          <li>People's Choice Award: $200 + Social media feature</li>
+          <li>All participants receive certificate of participation</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div>
+      <div class="card" style="margin-bottom: 1rem; background: rgba(34,197,94,0.05); border-left: 4px solid #22c55e;">
+        <h4>📅 Upcoming Competitions</h4>
+        <div style="margin-top: 1rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; padding: 0.5rem; background: rgba(255,255,255,0.05); border-radius: 6px;">
+            <span><strong>Poetry Slam</strong></span>
+            <span class="badge">Sept 15</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; padding: 0.5rem; background: rgba(255,255,255,0.05); border-radius: 6px;">
+            <span><strong>Short Film Contest</strong></span>
+            <span class="badge">Oct 1</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; padding: 0.5rem; background: rgba(255,255,255,0.05); border-radius: 6px;">
+            <span><strong>Cultural Fashion Show</strong></span>
+            <span class="badge">Oct 20</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.5rem; background: rgba(255,255,255,0.05); border-radius: 6px;">
+            <span><strong>Annual Talent Showcase</strong></span>
+            <span class="badge">Nov 15</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card" style="background: rgba(239,68,68,0.05); border-left: 4px solid #ef4444;">
+        <h4>📋 How to Participate</h4>
+        <ol style="margin: 1rem 0; padding-left: 1.2rem; line-height: 1.6;">
+          <li>Review competition guidelines and rules</li>
+          <li>Complete online registration form</li>
+          <li>Submit required materials (videos, portfolios, etc.)</li>
+          <li>Attend mandatory orientation session</li>
+          <li>Participate in preliminaries (if applicable)</li>
+          <li>Perform/present at final competition</li>
+        </ol>
+        <div style="text-align: center; margin-top: 1rem;">
+          <a class="btn" href="join.html">Register Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="margin-top: 3rem;">
+  <div class="card">
+    <h2>👨‍🏫 Meet Our Workshop Instructors</h2>
+    <div class="grid grid-3" style="margin-top: 1.5rem;">
+      <div class="card" style="text-align: center; background: rgba(59,130,246,0.05);">
+        <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold;">MR</div>
+        <h4>Maria Rodriguez</h4>
+        <p style="color: var(--brand); font-weight: 600;">Visual Arts Instructor</p>
+        <p style="font-size: 0.9rem; color: var(--muted);">MFA in Fine Arts, 15+ years teaching experience, exhibited in major galleries worldwide.</p>
+      </div>
+      
+      <div class="card" style="text-align: center; background: rgba(236,72,153,0.05);">
+        <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #ec4899, #be185d); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold;">JL</div>
+        <h4>James Liu</h4>
+        <p style="color: var(--accent); font-weight: 600;">Music Production Specialist</p>
+        <p style="font-size: 0.9rem; color: var(--muted);">Professional musician and producer, worked with Grammy-nominated artists, multi-instrumentalist.</p>
+      </div>
+      
+      <div class="card" style="text-align: center; background: rgba(168,85,247,0.05);">
+        <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #a855f7, #7c3aed); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold;">AS</div>
+        <h4>Aisha Singh</h4>
+        <p style="color: var(--brand-3); font-weight: 600;">Dance & Movement Coach</p>
+        <p style="font-size: 0.9rem; color: var(--muted);">Trained in classical Indian dance, contemporary, and hip-hop. International performance experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<img src="assets/img/handon.png" alt="Cultural workshops and creative programs" style="width:100%;border-radius:16px;margin-top:2rem"/>
+
+  </main>
+  
+<footer>
+  <div class="container cols">
+    <div>
+      <h3>🎭 Campus Events & Culture Hub</h3>
+      <p>Your gateway to vibrant campus life, cultural diversity, and unforgettable experiences that define college memories. Join us in celebrating creativity, tradition, and innovation!</p>
+      <ul class="inline">
+        <li class="badge" style="background:rgba(59,130,246,0.2);color:#3b82f6;border-color:#3b82f6">#CulturalFests</li>
+        <li class="badge" style="background:rgba(239,68,68,0.2);color:#ef4444;border-color:#ef4444">#Dance</li>
+        <li class="badge" style="background:rgba(37,99,235,0.2);color:#2563eb;border-color:#2563eb">#Music</li>
+        <li class="badge" style="background:rgba(124,58,237,0.2);color:#7c3aed;border-color:#7c3aed">#Theatre</li>
+        <li class="badge" style="background:rgba(5,150,105,0.2);color:#059669;border-color:#059669">#Art</li>
+        <li class="badge" style="background:rgba(220,38,38,0.2);color:#dc2626;border-color:#dc2626">#Workshops</li>
+      </ul>
+    </div>
+    <div>
+      <h4>🎪 Event Categories</h4>
+      <ul style="list-style:none;padding:0;line-height:2">
+        <li><a href="events.html">🎵 Music Festivals</a></li>
+        <li><a href="events.html">💃 Dance Competitions</a></li>
+        <li><a href="events.html">🎭 Theatre Productions</a></li>
+        <li><a href="events.html">🎨 Art Exhibitions</a></li>
+        <li><a href="events.html">🌍 Cultural Nights</a></li>
+        <li><a href="events.html">📚 Literary Events</a></li>
+        <li><a href="gallery.html">📸 Event Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>🤝 Connect With Us</h4>
+      <div style="line-height:2">
+        <p>📧 events@college.edu</p>
+        <p>📱 +1 (555) CULTURE</p>
+        <p>📍 Student Activity Center, Block A</p>
+        <p>🕒 Mon-Fri: 9AM-8PM</p>
+        <p>📱 Follow us on social media</p>
+        <div style="margin-top:1rem">
+          <span style="font-size:1.5rem">📘 📷 🐦 🎵</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container" style="font-size:.9rem;color:rgba(255,255,255,0.8);text-align:center;padding:1.5rem 0;border-top:1px solid rgba(255,255,255,0.2)">
+    © 2025 Campus Events & Culture Hub — Celebrating diversity, creativity, and student life. 🎉✨
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

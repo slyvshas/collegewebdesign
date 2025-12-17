@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>FAQ • Techspire College Cultural Hub</title>
+  <meta name="description" content="Frequently asked questions about Techspire College cultural events, registration, volunteering, and participation in Kathmandu, Nepal."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  
+<nav>
+  <div class="container navbar">
+    <div class="nav-brand"><span class="logo"></span> <span>Techspire Cultural Hub</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="">About</a>
+      
+      <div class="dropdown">
+        <a href="events.html" class="dropdown-toggle">Events <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="events.html">All Events</a>
+          <a href="events.html#music">🎵 Music Events</a>
+          <a href="events.html#dance">💃 Dance Shows</a>
+          <a href="events.html#theatre">🎭 Theatre</a>
+          <a href="events.html#art">🎨 Art Exhibitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="workshops.html" class="dropdown-toggle">Programs <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Cultural Programs</a>
+          <a href="resources.html">Festivals</a>
+          <a href="workshops.html#workshops">Workshops</a>
+          <a href="workshops.html#competitions">Competitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="gallery.html" class="dropdown-toggle">Media <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="gallery.html">Photo Gallery</a>
+          <a href="blog.html">News & Updates</a>
+          <a href="press.html">Press Coverage</a>
+        </div>
+      </div>
+      
+      <a href="team.html" class="">Organizers</a>
+      <a href="join.html" class="">Register</a>
+      <a href="contact.html" class="">Contact</a>
+    </div>
+    <div style="display:flex;gap:.5rem">
+      <button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+  <main class="container">
+    
+<div class="card card-gradient fade-in" style="margin-bottom: 2rem; text-align: center;">
+  <h1>❓ Frequently Asked Questions</h1>
+  <p style="font-size: 1.1rem; color: var(--muted);">Got questions about our cultural events and programs? Find quick answers below or contact us directly!</p>
+</div>
+
+<div class="card" style="margin-bottom: 2rem;">
+  <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+    <div style="flex: 1;">
+      <input type="text" id="faq-search" placeholder="🔍 Search frequently asked questions..." 
+             style="width: 100%; padding: 1rem; border: 2px solid rgba(59,130,246,0.2); border-radius: 12px; background: rgba(255,255,255,0.95); font-size: 1rem; transition: all 0.2s ease;"
+             onkeyup="searchFAQs(this.value)"/>
+    </div>
+    <button onclick="clearSearch()" class="btn btn-secondary" style="padding: 1rem; background: rgba(255,255,255,0.1); color: var(--text); border: 2px solid rgba(59,130,246,0.2);">
+      Clear
+    </button>
+  </div>
+  <p style="margin: 0; color: var(--muted); font-size: 0.9rem;">
+    <span id="faq-count">0</span> questions found | Click on any question to expand
+  </p>
+</div>
+
+<div id="faq-container">
+  <!-- Events & Registration -->
+  <div class="faq-category" data-category="events">
+    <h2 style="color: var(--brand); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+      <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🎭</span>
+      Events & Registration
+    </h2>
+    
+    <div class="faq-item card" data-keywords="register registration sign up join events participate">
+      <div class="faq-question" onclick="toggleFAQ(this)">
+        <h3 style="margin: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+          How do I register for cultural events?
+          <span class="faq-arrow" style="transition: transform 0.3s ease;">▼</span>
+        </h3>
+      </div>
+      <div class="faq-answer" style="display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(59,130,246,0.1);">
+        <p>Registration is easy! You can sign up for events in several ways:</p>
+        <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+          <li><strong>Online:</strong> Visit our <a href="join.html" style="color: var(--brand);">Registration Page</a> and select your preferred events</li>
+          <li><strong>In Person:</strong> Visit our office at Student Activity Center, Block A, Room 205</li>
+          <li><strong>Mobile:</strong> Use our QR codes posted around campus for quick registration</li>
+          <li><strong>Walk-in:</strong> Some events accept same-day registration (subject to availability)</li>
+        </ul>
+        <div class="alert" style="background: rgba(59,130,246,0.1); border-left: 4px solid #3b82f6;">
+          <strong>💡 Pro Tip:</strong> Register early for popular events as spots fill up quickly!
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item card" data-keywords="cost fee price money payment free paid">
+      <div class="faq-question" onclick="toggleFAQ(this)">
+        <h3 style="margin: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+          Are there any fees for participating in events?
+          <span class="faq-arrow" style="transition: transform 0.3s ease;">▼</span>
+        </h3>
+      </div>
+      <div class="faq-answer" style="display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(59,130,246,0.1);">
+        <p>Most of our events are FREE for students! Here's the breakdown:</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1rem 0;">
+          <div style="background: rgba(16,185,129,0.1); padding: 1rem; border-radius: 8px; border-left: 4px solid #10b981;">
+            <h4 style="margin: 0 0 0.5rem; color: #10b981;">🆓 Free Events</h4>
+            <ul style="margin: 0; padding-left: 1rem; font-size: 0.9rem;">
+              <li>Most cultural performances</li>
+              <li>Art exhibitions</li>
+              <li>Open mic nights</li>
+              <li>Basic workshops</li>
+            </ul>
+          </div>
+          <div style="background: rgba(245,158,11,0.1); padding: 1rem; border-radius: 8px; border-left: 4px solid #f59e0b;">
+            <h4 style="margin: 0 0 0.5rem; color: #f59e0b;">💰 Paid Events</h4>
+            <ul style="margin: 0; padding-left: 1rem; font-size: 0.9rem;">
+              <li>Special guest performances ($5-15)</li>
+              <li>Professional workshops ($10-25)</li>
+              <li>Cultural trip transportation</li>
+              <li>Premium materials for art classes</li>
+            </ul>
+          </div>
+        </div>
+        <p style="margin: 1rem 0 0;"><strong>💳 Payment:</strong> We accept cash, card, student account charges, and work-study credits.</p>
+      </div>
+    </div>
+
+    <div class="faq-item card" data-keywords="cancel refund change reschedule booking">
+      <div class="faq-question" onclick="toggleFAQ(this)">
+        <h3 style="margin: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+          Can I cancel or change my event registration?
+          <span class="faq-arrow" style="transition: transform 0.3s ease;">▼</span>
+        </h3>
+      </div>
+      <div class="faq-answer" style="display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(59,130,246,0.1);">
+        <p>Yes! We understand that schedules change. Here's our flexible policy:</p>
+        <div style="background: rgba(59,130,246,0.05); padding: 1rem; border-radius: 8px; margin: 1rem 0;">
+          <h4 style="margin: 0 0 1rem; color: var(--brand);">📋 Cancellation Policy</h4>
+          <ul style="margin: 0; padding-left: 1rem;">
+            <li><strong>Free Events:</strong> Cancel anytime up to 2 hours before</li>
+            <li><strong>Paid Events:</strong> Full refund if canceled 48+ hours before</li>
+            <li><strong>Workshops:</strong> Transfer to another session within same month</li>
+            <li><strong>Emergency:</strong> We're flexible for genuine emergencies</li>
+          </ul>
+        </div>
+        <p><strong>How to Cancel:</strong> Email us at <a href="mailto:events@college.edu" style="color: var(--brand);">events@college.edu</a> or call +1 (555) CULTURE</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Participation & Requirements -->
+  <div class="faq-category" data-category="participation">
+    <h2 style="color: var(--brand); margin: 2rem 0 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+      <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #ef4444, #dc2626); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🎨</span>
+      Participation & Requirements
+    </h2>
+
+    <div class="faq-item card" data-keywords="beginner experience skill level requirements new">
+      <div class="faq-question" onclick="toggleFAQ(this)">
+        <h3 style="margin: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+          Do I need prior experience to participate?
+          <span class="faq-arrow" style="transition: transform 0.3s ease;">▼</span>
+        </h3>
+      </div>
+      <div class="faq-answer" style="display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(59,130,246,0.1);">
+        <p><strong>Absolutely not!</strong> Our events welcome everyone, regardless of experience level.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0;">
+          <div style="text-align: center; padding: 1rem; background: rgba(16,185,129,0.05); border-radius: 8px;">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🌱</div>
+            <h4 style="margin: 0; color: #10b981;">Beginner Friendly</h4>
+            <p style="margin: 0.5rem 0 0; font-size: 0.9rem;">Most events include tutorials</p>
+          </div>
+          <div style="text-align: center; padding: 1rem; background: rgba(59,130,246,0.05); border-radius: 8px;">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎯</div>
+            <h4 style="margin: 0; color: #3b82f6;">Skill Building</h4>
+            <p style="margin: 0.5rem 0 0; font-size: 0.9rem;">Learn as you participate</p>
+          </div>
+          <div style="text-align: center; padding: 1rem; background: rgba(147,51,234,0.05); border-radius: 8px;">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🤝</div>
+            <h4 style="margin: 0; color: #9333ea;">Peer Support</h4>
+            <p style="margin: 0.5rem 0 0; font-size: 0.9rem;">Experienced students help newcomers</p>
+          </div>
+        </div>
+        <p>We believe cultural participation is about passion, not perfection!</p>
+      </div>
+    </div>
+
+    <div class="faq-item card" data-keywords="international students culture diversity language">
+      <div class="faq-question" onclick="toggleFAQ(this)">
+        <h3 style="margin: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+          Are international students welcome to share their culture?
+          <span class="faq-arrow" style="transition: transform 0.3s ease;">▼</span>
+        </h3>
+      </div>
+      <div class="faq-answer" style="display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(59,130,246,0.1);">
+        <p><strong>Yes, absolutely!</strong> International students are the heart of our cultural diversity.</p>
+        <div style="background: rgba(245,158,11,0.1); padding: 1rem; border-radius: 8px; margin: 1rem 0; border-left: 4px solid #f59e0b;">
+          <h4 style="margin: 0 0 1rem; color: #f59e0b;">🌍 Ways to Share Your Culture:</h4>
+          <ul style="margin: 0; padding-left: 1rem;">
+            <li><strong>Cultural Nights:</strong> Present your country's traditions, food, and music</li>
+            <li><strong>Language Exchange:</strong> Teach your native language through fun activities</li>
+            <li><strong>Cooking Workshops:</strong> Share traditional recipes and cooking techniques</li>
+            <li><strong>Art & Crafts:</strong> Demonstrate traditional arts from your culture</li>
+            <li><strong>Storytelling:</strong> Share folklore, history, and personal experiences</li>
+          </ul>
+        </div>
+        <p><strong>📞 Get Started:</strong> Contact our International Student Coordinator at <a href="mailto:international@college.edu" style="color: var(--brand);">international@college.edu</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Volunteering & Leadership -->
+  <div class="faq-category" data-category="volunteer">
+    <h2 style="color: var(--brand); margin: 2rem 0 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+      <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #10b981, #059669); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🙋</span>
+      Volunteering & Leadership
+    </h2>
+
+    <div class="faq-item card" data-keywords="volunteer help assist organize events behind scenes">
+      <div class="faq-question" onclick="toggleFAQ(this)">
+        <h3 style="margin: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+          How can I volunteer for events?
+          <span class="faq-arrow" style="transition: transform 0.3s ease;">▼</span>
+        </h3>
+      </div>
+      <div class="faq-answer" style="display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(59,130,246,0.1);">
+        <p>We love volunteers! There are many ways to get involved behind the scenes:</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1rem 0;">
+          <div style="background: rgba(59,130,246,0.05); padding: 1rem; border-radius: 8px;">
+            <h4 style="margin: 0 0 0.5rem; color: #3b82f6;">🎪 Event Setup</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Help with decorations, stage setup, and venue preparation</p>
+          </div>
+          <div style="background: rgba(239,68,68,0.05); padding: 1rem; border-radius: 8px;">
+            <h4 style="margin: 0 0 0.5rem; color: #ef4444;">📋 Registration Desk</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Check-in attendees and distribute event materials</p>
+          </div>
+          <div style="background: rgba(147,51,234,0.05); padding: 1rem; border-radius: 8px;">
+            <h4 style="margin: 0 0 0.5rem; color: #9333ea;">📸 Documentation</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Photography, videography, and social media coverage</p>
+          </div>
+        </div>
+        <p><strong>🎁 Volunteer Benefits:</strong> Free event tickets, volunteer appreciation dinner, community service hours, and leadership experience!</p>
+        <p><strong>Sign Up:</strong> Email <a href="mailto:volunteers@college.edu" style="color: var(--brand);">volunteers@college.edu</a> or fill out our <a href="join.html" style="color: var(--brand);">volunteer form</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Technical & Support -->
+  <div class="faq-category" data-category="support">
+    <h2 style="color: var(--brand); margin: 2rem 0 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+      <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #8b5cf6, #7c3aed); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🛠️</span>
+      Support & Contact
+    </h2>
+
+    <div class="faq-item card" data-keywords="contact help support phone email office hours">
+      <div class="faq-question" onclick="toggleFAQ(this)">
+        <h3 style="margin: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+          How can I get help or contact someone?
+          <span class="faq-arrow" style="transition: transform 0.3s ease;">▼</span>
+        </h3>
+      </div>
+      <div class="faq-answer" style="display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(59,130,246,0.1);">
+        <p>We're here to help! Multiple ways to reach us:</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1rem 0;">
+          <div style="background: rgba(59,130,246,0.05); padding: 1rem; border-radius: 8px; text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📧</div>
+            <h4 style="margin: 0; color: #3b82f6;">Email</h4>
+            <p style="margin: 0.5rem 0; font-size: 0.9rem;"><a href="mailto:events@college.edu" style="color: var(--brand);">events@college.edu</a></p>
+            <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Response within 24 hours</p>
+          </div>
+          <div style="background: rgba(16,185,129,0.05); padding: 1rem; border-radius: 8px; text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📱</div>
+            <h4 style="margin: 0; color: #10b981;">Phone</h4>
+            <p style="margin: 0.5rem 0; font-size: 0.9rem;">+1 (555) CULTURE</p>
+            <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Mon-Fri: 9AM-6PM</p>
+          </div>
+          <div style="background: rgba(239,68,68,0.05); padding: 1rem; border-radius: 8px; text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🏢</div>
+            <h4 style="margin: 0; color: #ef4444;">In Person</h4>
+            <p style="margin: 0.5rem 0; font-size: 0.9rem;">Student Activity Center<br>Block A, Room 205</p>
+            <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Walk-ins welcome</p>
+          </div>
+        </div>
+        <div class="alert" style="background: rgba(245,158,11,0.1); border-left: 4px solid #f59e0b;">
+          <strong>🚨 Emergency:</strong> For urgent event-day issues, call our emergency line: +1 (555) 911-HELP
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-top: 2rem; text-align: center; background: rgba(59,130,246,0.05); border-left: 4px solid #3b82f6;">
+  <h3>❓ Still Have Questions?</h3>
+  <p>Can't find what you're looking for? We're always happy to help!</p>
+  <div style="display: flex; justify-content: center; gap: 1rem; margin-top: 1rem;">
+    <a href="contact.html" class="btn">Contact Us Directly</a>
+    <a href="join.html" class="btn btn-secondary" style="background: rgba(255,255,255,0.1); color: var(--text);">Join Our Community</a>
+  </div>
+</div>
+
+  </main>
+  
+<footer>
+  <div class="container cols">
+    <div>
+      <h3>🎭 Campus Events & Culture Hub</h3>
+      <p>Your gateway to vibrant campus life, cultural diversity, and unforgettable experiences that define college memories. Join us in celebrating creativity, tradition, and innovation!</p>
+      <ul class="inline">
+        <li class="badge" style="background:rgba(59,130,246,0.2);color:#3b82f6;border-color:#3b82f6">#CulturalFests</li>
+        <li class="badge" style="background:rgba(239,68,68,0.2);color:#ef4444;border-color:#ef4444">#Dance</li>
+        <li class="badge" style="background:rgba(37,99,235,0.2);color:#2563eb;border-color:#2563eb">#Music</li>
+        <li class="badge" style="background:rgba(124,58,237,0.2);color:#7c3aed;border-color:#7c3aed">#Theatre</li>
+        <li class="badge" style="background:rgba(5,150,105,0.2);color:#059669;border-color:#059669">#Art</li>
+      </ul>
+    </div>
+    <div>
+      <h4>🎪 Quick Links</h4>
+      <ul style="list-style:none;padding:0;line-height:2">
+        <li><a href="events.html">🎵 Events Calendar</a></li>
+        <li><a href="gallery.html">📸 Photo Gallery</a></li>
+        <li><a href="workshops.html">🎨 Workshops</a></li>
+        <li><a href="join.html">📝 Register</a></li>
+        <li><a href="blog.html">📰 News & Updates</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>📞 Contact Info</h4>
+      <div style="line-height:2">
+        <p>📧 events@college.edu</p>
+        <p>📱 +1 (555) CULTURE</p>
+        <p>📍 Student Activity Center, Block A</p>
+        <p>🕒 Mon-Fri: 9AM-6PM</p>
+      </div>
+    </div>
+  </div>
+  <div class="container" style="font-size:.9rem;color:rgba(255,255,255,0.8);text-align:center;padding:1.5rem 0;border-top:1px solid rgba(255,255,255,0.2)">
+    © 2025 Campus Events & Culture Hub — Celebrating diversity, creativity, and student life. 🎉✨
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+
+<script>
+// FAQ Search and Toggle Functionality
+function searchFAQs(query) {
+  const faqItems = document.querySelectorAll('.faq-item');
+  const faqCount = document.getElementById('faq-count');
+  let visibleCount = 0;
+  
+  query = query.toLowerCase().trim();
+  
+  faqItems.forEach(item => {
+    const keywords = item.dataset.keywords || '';
+    const question = item.querySelector('.faq-question h3').textContent;
+    const answer = item.querySelector('.faq-answer').textContent;
+    
+    const searchText = (keywords + ' ' + question + ' ' + answer).toLowerCase();
+    
+    if (query === '' || searchText.includes(query)) {
+      item.style.display = 'block';
+      visibleCount++;
+    } else {
+      item.style.display = 'none';
+    }
+  });
+  
+  faqCount.textContent = visibleCount;
+  
+  // Show/hide categories based on visible items
+  document.querySelectorAll('.faq-category').forEach(category => {
+    const visibleItems = category.querySelectorAll('.faq-item[style="display: block;"], .faq-item:not([style*="display: none"])');
+    category.style.display = visibleItems.length > 0 ? 'block' : 'none';
+  });
+}
+
+function clearSearch() {
+  document.getElementById('faq-search').value = '';
+  searchFAQs('');
+}
+
+function toggleFAQ(questionElement) {
+  const faqItem = questionElement.closest('.faq-item');
+  const answer = faqItem.querySelector('.faq-answer');
+  const arrow = questionElement.querySelector('.faq-arrow');
+  
+  if (answer.style.display === 'none' || answer.style.display === '') {
+    answer.style.display = 'block';
+    arrow.style.transform = 'rotate(180deg)';
+    questionElement.style.color = 'var(--brand)';
+  } else {
+    answer.style.display = 'none';
+    arrow.style.transform = 'rotate(0deg)';
+    questionElement.style.color = '';
+  }
+}
+
+// Initialize FAQ count
+document.addEventListener('DOMContentLoaded', function() {
+  searchFAQs('');
+});
+</script>
+
+</body>
+</html>

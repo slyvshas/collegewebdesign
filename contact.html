@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact • Techspire College Cultural Hub</title>
+  <meta name="description" content="Get in touch with Techspire College Cultural Hub team. Contact us for event inquiries, partnerships, and cultural program information in Kathmandu, Nepal."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  
+<nav>
+  <div class="container navbar">
+    <div class="nav-brand"><span class="logo"></span> <span>Techspire Cultural Hub</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="">About</a>
+      
+      <div class="dropdown">
+        <a href="events.html" class="dropdown-toggle">Events <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="events.html">All Events</a>
+          <a href="events.html#music">🎵 Music Events</a>
+          <a href="events.html#dance">💃 Dance Shows</a>
+          <a href="events.html#theatre">🎭 Theatre</a>
+          <a href="events.html#art">🎨 Art Exhibitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="workshops.html" class="dropdown-toggle">Programs <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Cultural Programs</a>
+          <a href="resources.html">Festivals</a>
+          <a href="workshops.html#workshops">Workshops</a>
+          <a href="workshops.html#competitions">Competitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="gallery.html" class="dropdown-toggle">Media <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="gallery.html">Photo Gallery</a>
+          <a href="blog.html">News & Updates</a>
+          <a href="press.html">Press Coverage</a>
+        </div>
+      </div>
+      
+      <a href="team.html" class="">Organizers</a>
+      <a href="join.html" class="">Register</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <div style="display:flex;gap:.5rem">
+      <button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+  <main class="container">
+    
+<div class="card card-gradient fade-in" style="margin-bottom: 2rem; text-align: center;">
+  <h1>📞 Get In Touch</h1>
+  <p style="font-size: 1.1rem; color: var(--muted);">Have questions about events, want to collaborate, or need assistance? We're here to help make your cultural experience amazing!</p>
+</div>
+
+<div class="grid grid-2" style="gap: 2rem;">
+  <div>
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <h2>💌 Send Us a Message</h2>
+      <form id="contactForm" data-validate style="margin-top: 1.5rem;">
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Full Name <span style="color:#ef4444">*</span></label>
+          <input id="name" class="input" required placeholder="Enter your full name" style="width: 100%;"/>
+          <div class="error-message" style="color: #ef4444; font-size: 0.85rem; margin-top: 0.25rem; display: none;"></div>
+        </div>
+        
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Email Address <span style="color:#ef4444">*</span></label>
+          <input id="email" class="input" type="email" required placeholder="your.email@university.edu" style="width: 100%;"/>
+          <div class="error-message" style="color: #ef4444; font-size: 0.85rem; margin-top: 0.25rem; display: none;"></div>
+        </div>
+        
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Phone Number</label>
+          <input id="phone" class="input" type="tel" placeholder="+1 (555) 123-4567" style="width: 100%;"/>
+        </div>
+        
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Inquiry Type <span style="color:#ef4444">*</span></label>
+          <select id="inquiryType" class="input" required style="width: 100%;">
+            <option value="">Select inquiry type...</option>
+            <option value="event-info">🎭 Event Information</option>
+            <option value="registration">📝 Event Registration</option>
+            <option value="partnership">🤝 Partnership/Collaboration</option>
+            <option value="volunteer">🙋 Volunteer Opportunities</option>
+            <option value="media">📺 Media & Press</option>
+            <option value="technical">🔧 Technical Support</option>
+            <option value="feedback">💬 Feedback & Suggestions</option>
+            <option value="other">📋 Other</option>
+          </select>
+          <div class="error-message" style="color: #ef4444; font-size: 0.85rem; margin-top: 0.25rem; display: none;"></div>
+        </div>
+        
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Message <span style="color:#ef4444">*</span></label>
+          <textarea id="message" class="input" rows="5" required placeholder="Tell us more about your inquiry, questions, or how we can help you..." style="width: 100%; resize: vertical;"></textarea>
+          <div class="error-message" style="color: #ef4444; font-size: 0.85rem; margin-top: 0.25rem; display: none;"></div>
+        </div>
+        
+        <div style="margin-bottom: 1.5rem;">
+          <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+            <input type="checkbox" id="newsletter" style="accent-color: var(--brand);"/>
+            <span>Subscribe to our newsletter for event updates and cultural highlights</span>
+          </label>
+        </div>
+        
+        <div style="display: flex; gap: 1rem;">
+          <button type="submit" class="btn" style="flex: 1;">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" style="display: none;">Sending...</span>
+          </button>
+          <button type="reset" class="btn btn-secondary" style="background: rgba(255,255,255,0.1); color: var(--text);">Clear Form</button>
+        </div>
+      </form>
+      
+      <div id="form-success" class="alert" style="margin-top: 1rem; background: rgba(16,185,129,0.1); border-left: 4px solid #10b981; color: #10b981; display: none;">
+        ✅ Thank you! Your message has been sent successfully. We'll get back to you within 24 hours.
+      </div>
+    </div>
+  </div>
+  
+  <div>
+    <div class="card" style="margin-bottom: 1.5rem; background: linear-gradient(135deg, rgba(59,130,246,0.05), rgba(147,197,253,0.05)); border-left: 4px solid #3b82f6;">
+      <h3>🏢 Visit Our Office</h3>
+      <div style="margin: 1rem 0;">
+        <p style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+          <span style="width: 40px; height: 40px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">📍</span>
+          <span><strong>Techspire College Campus</strong><br>New Baneshwor-10, Kathmandu, Nepal<br>Cultural Events Office - Ground Floor</span>
+        </p>
+        <p style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+          <span style="width: 40px; height: 40px; background: linear-gradient(135deg, #ef4444, #dc2626); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">🕒</span>
+          <span><strong>Office Hours</strong><br>Sunday-Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 3:00 PM (Events only)</span>
+        </p>
+        <p style="display: flex; align-items: center; gap: 0.75rem;">
+          <span style="width: 40px; height: 40px; background: linear-gradient(135deg, #10b981, #059669); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">📞</span>
+          <span><strong>Contact Numbers</strong><br>Main: 01-5916307<br>Mobile: 9801317733</span>
+        </p>
+      </div>
+      <div class="alert" style="background: rgba(245,158,11,0.1); border-left: 4px solid #f59e0b; color: #f59e0b;">
+        <strong>💡 Quick Tip:</strong> For urgent event-related inquiries during weekends, use our emergency contact or visit our social media pages for real-time updates.
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 1.5rem; background: linear-gradient(135deg, rgba(236,72,153,0.05), rgba(251,207,232,0.05)); border-left: 4px solid #ec4899;">
+      <h3>📧 Direct Contact Options</h3>
+      <div style="margin: 1rem 0; line-height: 1.8;">
+        <p><strong>🎭 Cultural Events:</strong> <a href="mailto:info@techspire.edu.np" style="color: var(--brand);">info@techspire.edu.np</a></p>
+        <p><strong>🤝 Partnerships:</strong> <a href="mailto:partnerships@techspire.edu.np" style="color: var(--brand);">partnerships@techspire.edu.np</a></p>
+        <p><strong>📺 Media Inquiries:</strong> <a href="mailto:media@techspire.edu.np" style="color: var(--brand);">media@techspire.edu.np</a></p>
+        <p><strong>🙋 Student Activities:</strong> <a href="mailto:students@techspire.edu.np" style="color: var(--brand);">students@techspire.edu.np</a></p>
+        <p><strong>� Admissions:</strong> <a href="mailto:admissions@techspire.edu.np" style="color: var(--brand);">admissions@techspire.edu.np</a></p>
+      </div>
+    </div>
+
+    <div class="card" style="background: linear-gradient(135deg, rgba(147,51,234,0.05), rgba(168,85,247,0.05)); border-left: 4px solid #9333ea;">
+      <h3>🌐 Connect With Us</h3>
+      <p style="margin-bottom: 1rem;">Stay updated with our latest events and cultural happenings:</p>
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+        <a href="#" class="btn btn-social" style="background: #1877f2; color: white; text-decoration: none; padding: 0.75rem; border-radius: 8px; text-align: center; transition: all 0.2s ease;">
+          📘 Facebook
+        </a>
+        <a href="#" class="btn btn-social" style="background: #1da1f2; color: white; text-decoration: none; padding: 0.75rem; border-radius: 8px; text-align: center; transition: all 0.2s ease;">
+          🐦 Twitter
+        </a>
+        <a href="#" class="btn btn-social" style="background: #e4405f; color: white; text-decoration: none; padding: 0.75rem; border-radius: 8px; text-align: center; transition: all 0.2s ease;">
+          📷 Instagram
+        </a>
+        <a href="#" class="btn btn-social" style="background: #ff0000; color: white; text-decoration: none; padding: 0.75rem; border-radius: 8px; text-align: center; transition: all 0.2s ease;">
+          📺 YouTube
+        </a>
+      </div>
+      <div style="margin-top: 1rem; text-align: center;">
+        <p style="font-size: 0.9rem; color: var(--muted);">Follow us for daily updates, behind-the-scenes content, and exclusive announcements!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-top: 2rem; background: rgba(16,185,129,0.05); border-left: 4px solid #10b981;">
+  <h3>🗺️ Interactive Campus Map</h3>
+  <p style="margin-bottom: 1rem;">Find us at Techspire College, New Baneshwor, Kathmandu. Click for detailed directions.</p>
+  
+  <div style="position: relative; width: 100%; height: 400px; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(59,130,246,0.2);">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.6858!2d85.3240!3d27.7172!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb190a74aa1b35%3A0x74aa1b35!2sNew%20Baneshwor%2C%20Kathmandu%2044600%2C%20Nepal!5e0!3m2!1sen!2s!4v1635789876543!5m2!1sen!2s"
+      width="100%" 
+      height="100%" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    
+    <!-- Map overlay with quick info -->
+    <div style="position: absolute; top: 15px; left: 15px; background: rgba(255,255,255,0.95); padding: 1rem; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); max-width: 250px;">
+      <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+        <span style="font-size: 1.2rem;">📍</span>
+        <strong>Techspire College</strong>
+      </div>
+      <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">New Baneshwor-10, Kathmandu</p>
+      <p style="margin: 0.25rem 0 0; font-size: 0.8rem; color: var(--brand);">Cultural Hub Office</p>
+    </div>
+    
+    <!-- Transport info -->
+    <div style="position: absolute; bottom: 15px; right: 15px; background: rgba(59,130,246,0.9); color: white; padding: 0.75rem; border-radius: 10px; font-size: 0.85rem;">
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <span>🚌</span>
+        <span>Bus routes: 1, 3, 7</span>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Quick directions -->
+  <div class="grid grid-3" style="margin-top: 1.5rem; gap: 1rem;">
+    <div style="text-align: center; padding: 1rem; background: rgba(34,197,94,0.1); border-radius: 10px;">
+      <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">🚗</div>
+      <strong>By Car</strong>
+      <p style="font-size: 0.85rem; margin: 0.5rem 0 0; color: var(--muted);">15 min from Ratna Park<br>Parking available</p>
+    </div>
+    <div style="text-align: center; padding: 1rem; background: rgba(59,130,246,0.1); border-radius: 10px;">
+      <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">🚌</div>
+      <strong>By Bus</strong>
+      <p style="font-size: 0.85rem; margin: 0.5rem 0 0; color: var(--muted);">Routes 1, 3, 7<br>New Baneshwor stop</p>
+    </div>
+    <div style="text-align: center; padding: 1rem; background: rgba(168,85,247,0.1); border-radius: 10px;">
+      <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">🚶</div>
+      <strong>Walking</strong>
+      <p style="font-size: 0.85rem; margin: 0.5rem 0 0; color: var(--muted);">5 min from main road<br>Well-lit pathway</p>
+    </div>
+  </div>
+</div>
+
+  </main>
+  
+<footer>
+  <div class="container cols">
+    <div>
+      <h3>🎭 Campus Events & Culture Hub</h3>
+      <p>Your gateway to vibrant campus life, cultural diversity, and unforgettable experiences that define college memories. Join us in celebrating creativity, tradition, and innovation!</p>
+      <ul class="inline">
+        <li class="badge" style="background:rgba(59,130,246,0.2);color:#3b82f6;border-color:#3b82f6">#CulturalFests</li>
+        <li class="badge" style="background:rgba(239,68,68,0.2);color:#ef4444;border-color:#ef4444">#Dance</li>
+        <li class="badge" style="background:rgba(37,99,235,0.2);color:#2563eb;border-color:#2563eb">#Music</li>
+        <li class="badge" style="background:rgba(124,58,237,0.2);color:#7c3aed;border-color:#7c3aed">#Theatre</li>
+        <li class="badge" style="background:rgba(5,150,105,0.2);color:#059669;border-color:#059669">#Art</li>
+      </ul>
+    </div>
+    <div>
+      <h4>🎪 Quick Links</h4>
+      <ul style="list-style:none;padding:0;line-height:2">
+        <li><a href="events.html">🎵 Events Calendar</a></li>
+        <li><a href="gallery.html">📸 Photo Gallery</a></li>
+        <li><a href="workshops.html">🎨 Workshops</a></li>
+        <li><a href="join.html">📝 Register</a></li>
+        <li><a href="blog.html">📰 News & Updates</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>📞 Techspire Contact</h4>
+      <div style="line-height:2">
+        <p>📧 info@techspire.edu.np</p>
+        <p>📱 01-5916307 / 9801317733</p>
+        <p>📍 New Baneshwor-10, Kathmandu</p>
+        <p>🕒 Sun-Fri: 8AM-6PM</p>
+      </div>
+    </div>
+  </div>
+  <div class="container" style="font-size:.9rem;color:rgba(255,255,255,0.8);text-align:center;padding:1.5rem 0;border-top:1px solid rgba(255,255,255,0.2)">
+    © 2025 Techspire College Cultural Hub — Affiliated with APU Malaysia | New Baneshwor, Kathmandu 🇳�✨
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

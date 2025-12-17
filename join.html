@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Register • Campus Events & Cultural Hub</title>
+  <meta name="description" content="Register for upcoming cultural events, festivals, and campus activities."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  
+<nav>
+  <div class="container navbar">
+    <div class="nav-brand"><span class="logo"></span> <span>Campus Events & Culture</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="">About</a>
+      
+      <div class="dropdown">
+        <a href="events.html" class="dropdown-toggle">Events <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="events.html">All Events</a>
+          <a href="events.html#music">🎵 Music Events</a>
+          <a href="events.html#dance">💃 Dance Shows</a>
+          <a href="events.html#theatre">🎭 Theatre</a>
+          <a href="events.html#art">🎨 Art Exhibitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="workshops.html" class="dropdown-toggle">Programs <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Cultural Programs</a>
+          <a href="resources.html">Festivals</a>
+          <a href="workshops.html#workshops">Workshops</a>
+          <a href="workshops.html#competitions">Competitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="gallery.html" class="dropdown-toggle">Media <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="gallery.html">Photo Gallery</a>
+          <a href="blog.html">News & Updates</a>
+          <a href="press.html">Press Coverage</a>
+        </div>
+      </div>
+      
+      <a href="team.html" class="">Organizers</a>
+      <a href="join.html" class="active">Register</a>
+      <a href="contact.html" class="">Contact</a>
+    </div>
+    <div style="display:flex;gap:.5rem">
+      <button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+  <main class="container">
+    
+<div class="card card-gradient fade-in" style="margin-bottom: 2rem; text-align: center;">
+  <h1>🎟️ Event Registration</h1>
+  <p style="font-size: 1.1rem; color: var(--muted);">Join thousands of students in celebrating culture, creativity, and campus life</p>
+</div>
+
+<div class="grid grid-2" style="margin-bottom: 2rem;">
+  <div class="card" style="background: linear-gradient(135deg, rgba(59,130,246,0.05), rgba(6,182,212,0.05));">
+    <h3>🎪 Quick Registration</h3>
+    <p>Register for individual events and receive instant confirmation with event details and location.</p>
+    <div class="badge" style="background: rgba(59,130,246,0.1); color: #3b82f6;">Most Popular</div>
+  </div>
+  <div class="card" style="background: linear-gradient(135deg, rgba(16,185,129,0.05), rgba(245,158,11,0.05));">
+    <h3>🌟 VIP Access Pass</h3>
+    <p>Get priority access to all events, exclusive meet & greets, and behind-the-scenes content.</p>
+    <div class="badge" style="background: rgba(245,158,11,0.1); color: #f59e0b;">Premium</div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Register for Events</h2>
+  <form data-validate>
+    <div class="grid grid-2">
+      <div>
+        <label>Full Name<span style="color:#ef4444">*</span></label>
+        <input class="input" required placeholder="Your full name"/>
+      </div>
+      <div>
+        <label>Email<span style="color:#ef4444">*</span></label>
+        <input class="input" type="email" required placeholder="you@college.edu"/>
+      </div>
+      <div>
+        <label>Student ID</label>
+        <input class="input" placeholder="e.g., 2023CS001"/>
+      </div>
+      <div>
+        <label>Phone Number</label>
+        <input class="input" type="tel" placeholder="+1 (555) 123-4567"/>
+      </div>
+    </div>
+    
+    <div style="margin-top: 1rem;">
+      <label style="display:block;margin-bottom:.5rem">Interested Event Categories<span style="color:#ef4444">*</span></label>
+      <div class="grid grid-3" style="gap: 0.5rem;">
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;padding:0.5rem;border-radius:8px;background:rgba(59,130,246,0.05);">
+          <input type="checkbox" value="music"/>
+          <span>🎵 Music & Concerts</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;padding:0.5rem;border-radius:8px;background:rgba(16,185,129,0.05);">
+          <input type="checkbox" value="dance"/>
+          <span>💃 Dance Performances</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;padding:0.5rem;border-radius:8px;background:rgba(245,158,11,0.05);">
+          <input type="checkbox" value="theatre"/>
+          <span>🎭 Theatre & Drama</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;padding:0.5rem;border-radius:8px;background:rgba(139,92,246,0.05);">
+          <input type="checkbox" value="art"/>
+          <span>🎨 Art Exhibitions</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;padding:0.5rem;border-radius:8px;background:rgba(239,68,68,0.05);">
+          <input type="checkbox" value="cultural"/>
+          <span>🌍 Cultural Festivals</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;padding:0.5rem;border-radius:8px;background:rgba(6,182,212,0.05);">
+          <input type="checkbox" value="food"/>
+          <span>🍜 Food Events</span>
+        </label>
+      </div>
+    </div>
+
+    <div style="margin-top: 1rem;">
+      <label style="display:block;margin-bottom:.5rem">Registration Type</label>
+      <select class="input">
+        <option>Individual Event Registration (Free)</option>
+        <option>VIP Access Pass ($25/semester)</option>
+        <option>Cultural Club Member ($15/semester)</option>
+        <option>Volunteer Registration (Free + Benefits)</option>
+      </select>
+    </div>
+    
+    <label style="display:block;margin-top:1rem">Additional Comments or Dietary Restrictions</label>
+    <textarea rows="4" placeholder="Any special accommodations needed, dietary restrictions, or specific events you're excited about..."></textarea>
+    
+    <div class="alert" style="margin-top: 1rem;">
+      <h4>📱 Stay Updated</h4>
+      <p>By registering, you'll receive event reminders, exclusive updates, and invites to special events!</p>
+    </div>
+    
+    <div style="margin-top:1rem; display:flex; gap:0.75rem;">
+      <button class="btn">Complete Registration</button>
+      <button type="button" class="btn btn-secondary">Save as Draft</button>
+    </div>
+  </form>
+</div>
+
+  </main>
+  
+<footer>
+  <div class="container cols">
+    <div>
+      <h3>Programming & Tech Club</h3>
+      <p class="muted">A student-led academic & educational organization fostering coding skills, peer learning, and tech leadership.</p>
+      <ul class="inline">
+        <li class="badge">#JavaScript</li>
+        <li class="badge">#Python</li>
+        <li class="badge">#UI/UX</li>
+        <li class="badge">#Cloud</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="constitution.html">Constitution</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="press.html">Press</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: ptc@university.edu</p>
+      <p>Campus: Block C, Room 302</p>
+    </div>
+  </div>
+  <div class="container" style="font-size:.85rem;color:#9ca3af">
+    © 2025 Programming & Tech Club — Built for academic assignment demo.
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

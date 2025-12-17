@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Festivals • Techspire College Cultural Hub</title>
+  <meta name="description" content="Discover vibrant festivals and cultural celebrations at Techspire College - from Dashain and Tihar to International Cultural Fest and Innovation Showcase."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  
+<nav>
+  <div class="container navbar">
+    <div class="nav-brand"><span class="logo"></span> <span>Techspire Cultural Hub</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="">About</a>
+      
+      <div class="dropdown">
+        <a href="events.html" class="dropdown-toggle">Events <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="events.html">All Events</a>
+          <a href="events.html#music">🎵 Music Events</a>
+          <a href="events.html#dance">💃 Dance Shows</a>
+          <a href="events.html#theatre">🎭 Theatre</a>
+          <a href="events.html#art">🎨 Art Exhibitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="workshops.html" class="dropdown-toggle">Programs <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Cultural Programs</a>
+          <a href="resources.html" class="active">Festivals</a>
+          <a href="workshops.html#workshops">Workshops</a>
+          <a href="workshops.html#competitions">Competitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="gallery.html" class="dropdown-toggle">Media <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="gallery.html">Photo Gallery</a>
+          <a href="blog.html">News & Updates</a>
+          <a href="press.html">Press Coverage</a>
+        </div>
+      </div>
+      
+      <a href="team.html" class="">Organizers</a>
+      <a href="join.html" class="">Register</a>
+      <a href="contact.html" class="">Contact</a>
+    </div>
+    <div style="display:flex;gap:.5rem">
+      <button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+  <main class="container">
+    
+<div class="card card-gradient fade-in" style="margin-bottom: 2rem; text-align: center;">
+  <h1>🎊 Techspire Cultural Festivals</h1>
+  <p style="font-size: 1.1rem; color: var(--muted); margin-top: 1rem;">Experience the vibrant tapestry of cultures, traditions, and innovations through our year-round festival celebrations at Techspire College, New Baneshwor, Kathmandu.</p>
+</div>
+
+<div style="display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:2rem">
+  <div>
+    <h2 style="margin:0">Festival Calendar 2025</h2>
+    <p style="color: var(--muted); margin:0.5rem 0 0">Celebrating heritage, innovation, and community spirit</p>
+  </div>
+  <input id="filter" class="input" placeholder="Search festivals (e.g. 'dashain', 'holi', 'cultural')"/>
+</div>
+
+<!-- Major Festivals Section -->
+<section style="margin-bottom: 3rem;">
+  <h2 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+    <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #f59e0b, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🏮</span>
+    Nepali Traditional Festivals
+  </h2>
+  
+  <div class="grid grid-2" style="gap: 1.5rem;">
+    <div class="card" data-filterable data-tags="dashain nepal traditional october" style="background: linear-gradient(135deg, rgba(245,158,11,0.05), rgba(251,191,36,0.05)); border-left: 4px solid #f59e0b;">
+      <h3>🎊 Dashain Festival Celebration</h3>
+      <div style="display: flex; gap: 0.5rem; margin: 0.75rem 0;">
+        <span class="badge">📅 Oct 15-25, 2025</span>
+        <span class="badge">📍 Main Campus</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <p>The biggest festival celebration of the year! Join us for traditional rituals, cultural performances, authentic Nepali cuisine, and community gatherings. Special programs include:</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+        <li>Traditional Dashain tika ceremony</li>
+        <li>Cultural dance performances</li>
+        <li>Authentic Nepali food festival</li>
+        <li>Kite flying competition</li>
+        <li>Traditional music concerts</li>
+      </ul>
+      <div class="alert" style="margin-top: 1rem;">
+        <strong>Special Guest:</strong> Renowned cultural artist from Kathmandu Folk Music Society
+      </div>
+    </div>
+    
+    <div class="card" data-filterable data-tags="tihar nepal lights november" style="background: linear-gradient(135deg, rgba(168,85,247,0.05), rgba(196,181,253,0.05)); border-left: 4px solid #a855f7;">
+      <h3>🪔 Tihar - Festival of Lights</h3>
+      <div style="display: flex; gap: 0.5rem; margin: 0.75rem 0;">
+        <span class="badge">📅 Nov 1-5, 2025</span>
+        <span class="badge">📍 Campus Grounds</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <p>Experience the magical Festival of Lights with traditional ceremonies honoring different animals and Goddess Lakshmi. Highlights include:</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+        <li>Traditional deusi-bhailo singing</li>
+        <li>Campus decoration with lights</li>
+        <li>Cultural performances by students</li>
+        <li>Traditional sweets and delicacies</li>
+        <li>Photo exhibition: "Lights of Nepal"</li>
+      </ul>
+      <div class="alert" style="margin-top: 1rem;">
+        <strong>Special Program:</strong> International students sharing their light festivals
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- International Festivals -->
+<section style="margin-bottom: 3rem;">
+  <h2 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+    <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🌍</span>
+    International Cultural Festivals
+  </h2>
+  
+  <div class="grid grid-3">
+    <div class="card" data-filterable data-tags="holi colors march spring" style="background: linear-gradient(135deg, rgba(236,72,153,0.05), rgba(251,207,232,0.05)); border-left: 4px solid #ec4899;">
+      <h3>🌈 Holi - Festival of Colors</h3>
+      <div style="display: flex; gap: 0.5rem; margin: 0.75rem 0; flex-wrap: wrap;">
+        <span class="badge">📅 March 14, 2025</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <p>Celebrate the arrival of spring with vibrant colors, music, and joy! Open to all students and community members.</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem; font-size: 0.9rem;">
+        <li>Organic color throwing ceremony</li>
+        <li>Traditional gulal and abeer</li>
+        <li>Bollywood dance performances</li>
+        <li>Traditional sweets distribution</li>
+      </ul>
+    </div>
+    
+    <div class="card" data-filterable data-tags="diwali lights october indian" style="background: linear-gradient(135deg, rgba(245,158,11,0.05), rgba(251,191,36,0.05)); border-left: 4px solid #f59e0b;">
+      <h3>🪔 Diwali Celebration</h3>
+      <div style="display: flex; gap: 0.5rem; margin: 0.75rem 0; flex-wrap: wrap;">
+        <span class="badge">📅 November 1, 2025</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <p>Join our Indian student community in celebrating the Festival of Lights with traditional ceremonies and cultural programs.</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem; font-size: 0.9rem;">
+        <li>Rangoli making competition</li>
+        <li>Traditional Indian dance</li>
+        <li>Diya lighting ceremony</li>
+        <li>Indian cuisine tasting</li>
+      </ul>
+    </div>
+    
+    <div class="card" data-filterable data-tags="chinese new year lunar january" style="background: linear-gradient(135deg, rgba(239,68,68,0.05), rgba(248,113,113,0.05)); border-left: 4px solid #ef4444;">
+      <h3>🧧 Chinese New Year</h3>
+      <div style="display: flex; gap: 0.5rem; margin: 0.75rem 0; flex-wrap: wrap;">
+        <span class="badge">📅 January 29, 2025</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <p>Welcome the Year of the Snake with traditional Chinese celebrations, performances, and cultural exchange activities.</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem; font-size: 0.9rem;">
+        <li>Dragon and lion dance performances</li>
+        <li>Chinese calligraphy workshop</li>
+        <li>Traditional Chinese cuisine</li>
+        <li>Red envelope traditions</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Techspire Signature Festivals -->
+<section style="margin-bottom: 3rem;">
+  <h2 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+    <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #10b981, #059669); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🚀</span>
+    Techspire Signature Festivals
+  </h2>
+  
+  <div class="grid grid-2" style="gap: 1.5rem;">
+    <div class="card" data-filterable data-tags="cultural fest march techspire annual" style="background: linear-gradient(135deg, rgba(34,197,94,0.05), rgba(74,222,128,0.05)); border-left: 4px solid #22c55e;">
+      <h3>🎭 Annual Techspire Cultural Fest</h3>
+      <div style="display: flex; gap: 0.5rem; margin: 0.75rem 0;">
+        <span class="badge">📅 March 20-22, 2025</span>
+        <span class="badge">📍 New Baneshwor Campus</span>
+        <span class="badge">🎫 ₨200</span>
+      </div>
+      <p>Our flagship annual event showcasing the best of technology, culture, and innovation. Three days of non-stop entertainment, learning, and celebration!</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+        <li><strong>Day 1:</strong> Technology Exhibition & Startup Showcase</li>
+        <li><strong>Day 2:</strong> Cultural Performances & International Food Festival</li>
+        <li><strong>Day 3:</strong> Grand Concert & Awards Ceremony</li>
+      </ul>
+      <div class="alert" style="margin-top: 1rem;">
+        <strong>Featured:</strong> TEDx Techspire talks, Innovation competition with ₨1 lakh prize
+      </div>
+    </div>
+    
+    <div class="card" data-filterable data-tags="innovation tech startup may competition" style="background: linear-gradient(135deg, rgba(59,130,246,0.05), rgba(147,197,253,0.05)); border-left: 4px solid #3b82f6;">
+      <h3>💡 Innovation & Tech Festival</h3>
+      <div style="display: flex; gap: 0.5rem; margin: 0.75rem 0;">
+        <span class="badge">📅 May 15-17, 2025</span>
+        <span class="badge">📍 IT Labs & Innovation Zone</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <p>Celebrating the intersection of technology and culture through hackathons, innovation challenges, and tech demonstrations.</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+        <li>48-hour hackathon competition</li>
+        <li>AI & ML project exhibitions</li>
+        <li>Guest lectures from tech industry leaders</li>
+        <li>Startup pitch competition</li>
+        <li>Cultural app development challenge</li>
+      </ul>
+      <div class="alert" style="margin-top: 1rem;">
+        <strong>Prize Pool:</strong> ₨5 lakh total across all competitions
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Seasonal & Special Festivals -->
+<section style="margin-bottom: 3rem;">
+  <h2 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+    <span style="width: 50px; height: 50px; background: linear-gradient(135deg, #ec4899, #be185d); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">🌸</span>
+    Seasonal & Special Celebrations
+  </h2>
+  
+  <div class="grid grid-4">
+    <div class="card" data-filterable data-tags="spring festival april nature">
+      <h4>🌸 Spring Festival</h4>
+      <p style="font-size: 0.9rem;">April 15, 2025</p>
+      <p style="font-size: 0.85rem; color: var(--muted);">Celebrating renewal, growth, and new beginnings with outdoor activities and cultural performances.</p>
+    </div>
+    
+    <div class="card" data-filterable data-tags="monsoon festival july rain">
+      <h4>🌧️ Monsoon Cultural Week</h4>
+      <p style="font-size: 0.9rem;">July 10-16, 2025</p>
+      <p style="font-size: 0.85rem; color: var(--muted);">Indoor cultural activities, poetry readings, and traditional monsoon celebrations.</p>
+    </div>
+    
+    <div class="card" data-filterable data-tags="winter festival december warm">
+      <h4>❄️ Winter Warmth Festival</h4>
+      <p style="font-size: 0.9rem;">December 15, 2025</p>
+      <p style="font-size: 0.85rem; color: var(--muted);">Hot food festival, traditional winter clothing exhibition, and cozy cultural gatherings.</p>
+    </div>
+    
+    <div class="card" data-filterable data-tags="graduation may celebration academic">
+      <h4>🎓 Graduation Cultural Night</h4>
+      <p style="font-size: 0.9rem;">May 30, 2025</p>
+      <p style="font-size: 0.85rem; color: var(--muted);">Special celebration honoring graduating students with cultural performances and farewell activities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Festival Calendar Overview -->
+<section style="margin-bottom: 2rem;">
+  <div class="card card-gradient">
+    <h2 style="text-align: center; margin-bottom: 2rem;">📅 2025 Festival Calendar Overview</h2>
+    <div class="grid grid-3" style="gap: 1rem;">
+      <div style="text-align: center;">
+        <h4 style="color: var(--brand); margin-bottom: 0.5rem;">Spring Semester</h4>
+        <p style="font-size: 0.9rem; color: var(--muted);">Jan - May</p>
+        <ul style="text-align: left; font-size: 0.9rem;">
+          <li>Chinese New Year (Jan 29)</li>
+          <li>Holi Festival (Mar 14)</li>
+          <li>Cultural Fest (Mar 20-22)</li>
+          <li>Spring Festival (Apr 15)</li>
+          <li>Innovation Fest (May 15-17)</li>
+        </ul>
+      </div>
+      
+      <div style="text-align: center;">
+        <h4 style="color: var(--brand-2); margin-bottom: 0.5rem;">Summer Programs</h4>
+        <p style="font-size: 0.9rem; color: var(--muted);">Jun - Aug</p>
+        <ul style="text-align: left; font-size: 0.9rem;">
+          <li>International Student Week (Jun 10-16)</li>
+          <li>Monsoon Cultural Week (Jul 10-16)</li>
+          <li>Summer Music Festival (Aug 5)</li>
+        </ul>
+      </div>
+      
+      <div style="text-align: center;">
+        <h4 style="color: var(--brand-3); margin-bottom: 0.5rem;">Fall Semester</h4>
+        <p style="font-size: 0.9rem; color: var(--muted);">Sep - Dec</p>
+        <ul style="text-align: left; font-size: 0.9rem;">
+          <li>Dashain Celebration (Oct 15-25)</li>
+          <li>Tihar Festival (Nov 1-5)</li>
+          <li>Winter Warmth Festival (Dec 15)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+  
+<footer>
+  <div class="container cols">
+    <div>
+      <h3>🎊 Techspire Cultural Hub</h3>
+      <p class="muted">Celebrating the rich tapestry of cultures, traditions, and innovations at Techspire College, New Baneshwor, Kathmandu. Where technology meets tradition!</p>
+      <ul class="inline">
+        <li class="badge" style="background:rgba(245,158,11,0.2);color:#f59e0b;border-color:#f59e0b">#Dashain</li>
+        <li class="badge" style="background:rgba(168,85,247,0.2);color:#a855f7;border-color:#a855f7">#Tihar</li>
+        <li class="badge" style="background:rgba(236,72,153,0.2);color:#ec4899;border-color:#ec4899">#Holi</li>
+        <li class="badge" style="background:rgba(34,197,94,0.2);color:#22c55e;border-color:#22c55e">#CulturalFest</li>
+        <li class="badge" style="background:rgba(59,130,246,0.2);color:#3b82f6;border-color:#3b82f6">#Innovation</li>
+      </ul>
+    </div>
+    <div>
+      <h4>🎭 Festival Categories</h4>
+      <ul style="list-style:none;padding:0;line-height:2">
+        <li><a href="#traditional">🏮 Traditional Nepali</a></li>
+        <li><a href="#international">🌍 International</a></li>
+        <li><a href="#techspire">🚀 Techspire Signature</a></li>
+        <li><a href="#seasonal">🌸 Seasonal</a></li>
+        <li><a href="gallery.html">📸 Festival Gallery</a></li>
+        <li><a href="blog.html">📰 Festival News</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>📍 Festival Information</h4>
+      <div style="line-height:2">
+        <p>📧 festivals@techspire.edu.np</p>
+        <p>📱 01-5916307 / 9801317733</p>
+        <p>🏢 New Baneshwor-10, Kathmandu</p>
+        <p>🌐 techspire.edu.np/festivals</p>
+        <p>⏰ Festival Hotline: 24/7 during events</p>
+        <div style="margin-top:1rem">
+          <span style="font-size:1.5rem">📘 📷 🐦 📺</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-copyright">
+    © 2025 Techspire College Cultural Hub — Celebrating diversity, tradition, and innovation through festivals 🎊🇳🇵
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+<script>
+// Filter functionality for festivals
+const filterInput = document.getElementById('filter');
+const filterableItems = document.querySelectorAll('[data-filterable]');
+
+filterInput?.addEventListener('input', (e) => {
+  const query = e.target.value.toLowerCase();
+  
+  filterableItems.forEach(item => {
+    const tags = item.dataset.tags?.toLowerCase() || '';
+    const title = item.textContent.toLowerCase();
+    
+    if (tags.includes(query) || title.includes(query) || query === '') {
+      item.style.display = 'block';
+      item.style.opacity = '1';
+    } else {
+      item.style.display = 'none';
+      item.style.opacity = '0';
+    }
+  });
+});
+</script>
+
+</body>
+</html>
+      <p>Campus: Block C, Room 302</p>
+    </div>
+  </div>
+  <div class="container" style="font-size:.85rem;color:#9ca3af">
+    © 2025 Programming & Tech Club — Built for academic assignment demo.
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

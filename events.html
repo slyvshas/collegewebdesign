@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Events • Campus Events & Cultural Hub</title>
+  <meta name="description" content="Discover upcoming cultural events, festivals, performances, and celebrations on campus."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  
+<nav>
+  <div class="container navbar">
+    <div class="nav-brand"><span class="logo"></span> <span>Campus Events & Culture</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="">About</a>
+      
+      <div class="dropdown">
+        <a href="events.html" class="dropdown-toggle active">Events <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="events.html">All Events</a>
+          <a href="events.html#music">🎵 Music Events</a>
+          <a href="events.html#dance">💃 Dance Shows</a>
+          <a href="events.html#theatre">🎭 Theatre</a>
+          <a href="events.html#art">🎨 Art Exhibitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="workshops.html" class="dropdown-toggle">Programs <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Cultural Programs</a>
+          <a href="resources.html">Festivals</a>
+          <a href="workshops.html#workshops">Workshops</a>
+          <a href="workshops.html#competitions">Competitions</a>
+        </div>
+      </div>
+      
+      <div class="dropdown">
+        <a href="gallery.html" class="dropdown-toggle">Media <span class="dropdown-arrow">▼</span></a>
+        <div class="dropdown-menu">
+          <a href="gallery.html">Photo Gallery</a>
+          <a href="blog.html">News & Updates</a>
+          <a href="press.html">Press Coverage</a>
+        </div>
+      </div>
+      
+      <a href="team.html" class="">Organizers</a>
+      <a href="join.html" class="">Register</a>
+      <a href="contact.html" class="">Contact</a>
+    </div>
+    <div style="display:flex;gap:.5rem">
+      <button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+  <main class="container">
+    
+<div class="card card-gradient fade-in" style="margin-bottom: 2rem; text-align: center;">
+  <h1>🎉 Campus Events Calendar</h1>
+  <p style="font-size: 1.1rem; color: var(--muted);">Discover amazing cultural events, festivals, and celebrations happening on campus</p>
+</div>
+
+<div class="grid grid-3" style="margin-bottom: 2rem;">
+  <div class="card" style="background: linear-gradient(135deg, rgba(245,158,11,0.05), rgba(251,191,36,0.05)); border-left: 4px solid #f59e0b;">
+    <h4>🎭 This Week</h4>
+    <p style="font-size: 2rem; font-weight: bold; color: var(--brand); margin: 0.5rem 0;">8</p>
+    <p>Cultural events and performances scheduled</p>
+  </div>
+  <div class="card" style="background: linear-gradient(135deg, rgba(16,185,129,0.05), rgba(52,211,153,0.05)); border-left: 4px solid #10b981;">
+    <h4>🎪 This Month</h4>
+    <p style="font-size: 2rem; font-weight: bold; color: var(--accent); margin: 0.5rem 0;">25</p>
+    <p>Festivals and major celebrations</p>
+  </div>
+  <div class="card" style="background: linear-gradient(135deg, rgba(139,92,246,0.05), rgba(167,139,250,0.05)); border-left: 4px solid #8b5cf6;">
+    <h4>👥 Registered</h4>
+    <p style="font-size: 2rem; font-weight: bold; color: var(--brand-3); margin: 0.5rem 0;">1.2K</p>
+    <p>Students actively participating</p>
+  </div>
+</div>
+
+<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+    <h2 style="margin:0">🗓️ Upcoming Events</h2>
+    <input id="filter" class="input" placeholder="Filter events e.g. 'music', 'dance', 'festival'"/>
+  </div>
+  
+  <div class="grid grid-2" style="margin-top: 1.5rem; gap: 1rem;">
+    <div class="card" data-filterable data-tags="music concert live performance" style="border-left: 4px solid #3b82f6;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+        <h4 style="margin: 0;">🎵 Live Music Concert</h4>
+        <span class="badge" style="background: rgba(59,130,246,0.1); color: #3b82f6;">Tonight</span>
+      </div>
+      <p style="color: var(--muted); margin-bottom: 1rem;">Featured indie bands and student performers. Outdoor stage with food trucks!</p>
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+        <span class="badge">🗓️ Aug 29, 7:00 PM</span>
+        <span class="badge">📍 Central Quad</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <a href="#" class="btn" style="font-size: 0.9rem; padding: 0.6rem 1rem;">Register Now</a>
+    </div>
+
+    <div class="card" data-filterable data-tags="art exhibition visual arts" style="border-left: 4px solid #10b981;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+        <h4 style="margin: 0;">🎨 Student Art Exhibition</h4>
+        <span class="badge" style="background: rgba(16,185,129,0.1); color: #10b981;">Tomorrow</span>
+      </div>
+      <p style="color: var(--muted); margin-bottom: 1rem;">Showcasing paintings, sculptures, and digital art by talented student artists.</p>
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+        <span class="badge">🗓️ Aug 30, 4:00 PM</span>
+        <span class="badge">📍 Gallery Hall</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <a href="#" class="btn" style="font-size: 0.9rem; padding: 0.6rem 1rem;">Learn More</a>
+    </div>
+
+    <div class="card" data-filterable data-tags="dance performance cultural" style="border-left: 4px solid #f59e0b;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+        <h4 style="margin: 0;">💃 International Dance Night</h4>
+        <span class="badge" style="background: rgba(245,158,11,0.1); color: #f59e0b;">Sept 1</span>
+      </div>
+      <p style="color: var(--muted); margin-bottom: 1rem;">Traditional and contemporary dances from around the world performed by cultural clubs.</p>
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+        <span class="badge">🗓️ Sept 1, 6:30 PM</span>
+        <span class="badge">📍 Main Auditorium</span>
+        <span class="badge">🎫 $5</span>
+      </div>
+      <a href="#" class="btn" style="font-size: 0.9rem; padding: 0.6rem 1rem;">Buy Tickets</a>
+    </div>
+
+    <div class="card" data-filterable data-tags="festival food international culture" style="border-left: 4px solid #8b5cf6;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+        <h4 style="margin: 0;">🍜 International Food Festival</h4>
+        <span class="badge" style="background: rgba(139,92,246,0.1); color: #8b5cf6;">Sept 5-7</span>
+      </div>
+      <p style="color: var(--muted); margin-bottom: 1rem;">Taste authentic cuisines from 25+ countries. Cultural performances throughout the event!</p>
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+        <span class="badge">🗓️ Sept 5-7, All Day</span>
+        <span class="badge">📍 Central Quad</span>
+        <span class="badge">🎫 Free Entry</span>
+      </div>
+      <a href="#" class="btn" style="font-size: 0.9rem; padding: 0.6rem 1rem;">View Schedule</a>
+    </div>
+
+    <div class="card" data-filterable data-tags="theatre drama performance" style="border-left: 4px solid #06b6d4;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+        <h4 style="margin: 0;">🎭 Drama Club Performance</h4>
+        <span class="badge" style="background: rgba(6,182,212,0.1); color: #06b6d4;">Sept 10</span>
+      </div>
+      <p style="color: var(--muted); margin-bottom: 1rem;">"Romeo and Juliet" - A modern adaptation of the classic play with contemporary themes.</p>
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+        <span class="badge">🗓️ Sept 10, 8:00 PM</span>
+        <span class="badge">📍 Theatre Hall</span>
+        <span class="badge">🎫 $10</span>
+      </div>
+      <a href="#" class="btn" style="font-size: 0.9rem; padding: 0.6rem 1rem;">Buy Tickets</a>
+    </div>
+
+    <div class="card" data-filterable data-tags="poetry slam literature spoken word" style="border-left: 4px solid #ef4444;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+        <h4 style="margin: 0;">📝 Poetry Slam Competition</h4>
+        <span class="badge" style="background: rgba(239,68,68,0.1); color: #ef4444;">Sept 15</span>
+      </div>
+      <p style="color: var(--muted); margin-bottom: 1rem;">Express yourself through spoken word. Open mic and judged competition with prizes!</p>
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+        <span class="badge">🗓️ Sept 15, 7:00 PM</span>
+        <span class="badge">📍 Coffee House</span>
+        <span class="badge">🎫 Free</span>
+      </div>
+      <a href="#" class="btn" style="font-size: 0.9rem; padding: 0.6rem 1rem;">Sign Up</a>
+    </div>
+  </div>
+</div>
+
+<section style="margin-top: 3rem;">
+  <div class="card">
+    <h2 id="music">🎵 Music Events & Festivals</h2>
+    <div class="grid grid-2" style="margin-top: 1.5rem;">
+      <div class="card" style="background: linear-gradient(135deg, rgba(59,130,246,0.05), rgba(147,197,253,0.05)); border-left: 4px solid #3b82f6;">
+        <h4>🎸 Rock & Indie Festival</h4>
+        <p>Three days of non-stop music featuring local bands, student performers, and special guest artists.</p>
+        <div class="badge" style="background: rgba(59,130,246,0.1); color: #3b82f6;">October 12-14</div>
+        <p style="margin-top: 1rem; color: var(--muted);">Featured Acts: Electric Dreams, Campus Collective, Guest: Aurora Bay</p>
+      </div>
+      <div class="card" style="background: linear-gradient(135deg, rgba(168,85,247,0.05), rgba(196,181,253,0.05)); border-left: 4px solid #a855f7;">
+        <h4>🎼 Classical Music Evening</h4>
+        <p>An elegant evening of classical performances by our award-winning student orchestra and guest musicians.</p>
+        <div class="badge" style="background: rgba(168,85,247,0.1); color: #a855f7;">November 5</div>
+        <p style="margin-top: 1rem; color: var(--muted);">Program: Bach, Mozart, Beethoven, plus contemporary compositions</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="margin-top: 2rem;">
+  <div class="card">
+    <h2 id="dance">💃 Dance Shows & Competitions</h2>
+    <div class="grid grid-3" style="margin-top: 1.5rem;">
+      <div class="card" style="background: rgba(236,72,153,0.05); border-left: 4px solid #ec4899;">
+        <h4>🌍 World Dance Showcase</h4>
+        <p>Experience traditional and contemporary dances from around the globe performed by international student groups.</p>
+        <div class="badge" style="background: rgba(236,72,153,0.1); color: #ec4899;">Monthly</div>
+      </div>
+      <div class="card" style="background: rgba(249,115,22,0.05); border-left: 4px solid #f97316;">
+        <h4>🏆 Dance Battle Championship</h4>
+        <p>High-energy competition featuring hip-hop, breakdancing, and contemporary dance styles.</p>
+        <div class="badge" style="background: rgba(249,115,22,0.1); color: #f97316;">December 2</div>
+      </div>
+      <div class="card" style="background: rgba(34,197,94,0.05); border-left: 4px solid #22c55e;">
+        <h4>💫 Bollywood Dance Night</h4>
+        <p>Colorful celebration of Bollywood music and dance with traditional costumes and choreography.</p>
+        <div class="badge" style="background: rgba(34,197,94,0.1); color: #22c55e;">January 15</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="margin-top: 2rem;">
+  <div class="card">
+    <h2 id="theatre">🎭 Theatre Productions</h2>
+    <div class="grid grid-2" style="margin-top: 1.5rem;">
+      <div>
+        <h4>🎪 Upcoming Productions</h4>
+        <div style="margin-top: 1rem;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; padding: 1rem; background: rgba(6,182,212,0.05); border-radius: 8px; border-left: 4px solid #06b6d4;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #06b6d4, #0891b2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.2rem;">🎭</div>
+            <div>
+              <strong>Shakespeare in the Park</strong><br>
+              <span style="color: var(--muted); font-size: 0.9rem;">A Midsummer Night's Dream - Oct 20-22</span>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; padding: 1rem; background: rgba(139,92,246,0.05); border-radius: 8px; border-left: 4px solid #8b5cf6;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #8b5cf6, #7c3aed); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.2rem;">🎪</div>
+            <div>
+              <strong>Original Student Play</strong><br>
+              <span style="color: var(--muted); font-size: 0.9rem;">"Digital Disconnect" - Nov 15-17</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4>🎬 Behind the Scenes</h4>
+        <p>Our theatre program offers students hands-on experience in all aspects of production:</p>
+        <ul style="margin: 1rem 0; padding-left: 1.2rem;">
+          <li><strong>Acting:</strong> Professional coaching and method acting workshops</li>
+          <li><strong>Direction:</strong> Student directors work with experienced mentors</li>
+          <li><strong>Technical:</strong> Lighting, sound, and stage design opportunities</li>
+          <li><strong>Costume & Makeup:</strong> Creative design and historical research</li>
+        </ul>
+        <div class="alert" style="margin-top: 1.5rem;">
+          <strong>🌟 Audition Opportunities</strong><br>
+          Open auditions held every semester. No experience required - just passion and creativity!
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="margin-top: 2rem;">
+  <div class="card">
+    <h2 id="art">🎨 Art Exhibitions & Creative Showcases</h2>
+    <div class="grid grid-3" style="margin-top: 1.5rem;">
+      <div class="card" style="text-align: center; background: rgba(34,197,94,0.05);">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🖼️</div>
+        <h4>Student Gallery</h4>
+        <p>Monthly rotating exhibitions featuring student artwork across all mediums and styles.</p>
+        <div class="badge" style="background: rgba(34,197,94,0.1); color: #22c55e;">Always Open</div>
+      </div>
+      <div class="card" style="text-align: center; background: rgba(245,158,11,0.05);">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🏛️</div>
+        <h4>Guest Artist Series</h4>
+        <p>Professional artists from around the region showcase their work and conduct workshops.</p>
+        <div class="badge" style="background: rgba(245,158,11,0.1); color: #f59e0b;">Quarterly</div>
+      </div>
+      <div class="card" style="text-align: center; background: rgba(239,68,68,0.05);">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🎪</div>
+        <h4>Art & Technology Fair</h4>
+        <p>Interactive installations combining traditional art with digital technology and AI.</p>
+        <div class="badge" style="background: rgba(239,68,68,0.1); color: #ef4444;">Spring 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="margin-top: 2rem;">
+  <div class="card card-gradient">
+    <h2>📅 Event Planning & Registration Info</h2>
+    <div class="grid grid-2" style="margin-top: 1.5rem;">
+      <div>
+        <h4>🎫 How to Register</h4>
+        <ol style="margin: 1rem 0; padding-left: 1.2rem; line-height: 1.8;">
+          <li>Browse events on this page or check our calendar</li>
+          <li>Click "Register" or "Buy Tickets" for your chosen event</li>
+          <li>Fill out the registration form with your details</li>
+          <li>For paid events, complete payment via secure checkout</li>
+          <li>Receive confirmation email with event details</li>
+        </ol>
+        <div class="alert">
+          <strong>💡 Pro Tip:</strong> Sign up for our newsletter to get early access to popular events and exclusive discounts!
+        </div>
+      </div>
+      <div>
+        <h4>📋 Important Guidelines</h4>
+        <ul style="margin: 1rem 0; padding-left: 1.2rem; line-height: 1.8;">
+          <li><strong>Student ID:</strong> Required for all campus events</li>
+          <li><strong>Guest Policy:</strong> Up to 2 guests per student (guest fees may apply)</li>
+          <li><strong>Dress Code:</strong> Varies by event (specified in event details)</li>
+          <li><strong>Photography:</strong> Professional photographers at major events</li>
+          <li><strong>Accessibility:</strong> All venues are wheelchair accessible</li>
+        </ul>
+        <div style="margin-top: 1.5rem; text-align: center;">
+          <a class="btn" href="join.html">Register for Events</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+  
+<footer>
+  <div class="container cols">
+    <div>
+      <h3>🎭 Campus Events & Culture Hub</h3>
+      <p>Your gateway to vibrant campus life, cultural diversity, and unforgettable experiences that define college memories. Join us in celebrating creativity, tradition, and innovation!</p>
+      <ul class="inline">
+        <li class="badge" style="background:rgba(255,107,53,0.2);color:#ff6b35;border-color:#ff6b35">#CulturalFests</li>
+        <li class="badge" style="background:rgba(255,0,110,0.2);color:#ff006e;border-color:#ff006e">#Dance</li>
+        <li class="badge" style="background:rgba(67,97,238,0.2);color:#4361ee;border-color:#4361ee">#Music</li>
+        <li class="badge" style="background:rgba(114,9,183,0.2);color:#7209b7;border-color:#7209b7">#Theatre</li>
+        <li class="badge" style="background:rgba(6,255,165,0.2);color:#06ffa5;border-color:#06ffa5">#Art</li>
+        <li class="badge" style="background:rgba(16,185,129,0.2);color:#10b981;border-color:#10b981">#Workshops</li>
+      </ul>
+    </div>
+    <div>
+      <h4>🎪 Event Categories</h4>
+      <ul style="list-style:none;padding:0;line-height:2">
+        <li><a href="events.html">🎵 Music Festivals</a></li>
+        <li><a href="events.html">💃 Dance Competitions</a></li>
+        <li><a href="events.html">🎭 Theatre Productions</a></li>
+        <li><a href="events.html">🎨 Art Exhibitions</a></li>
+        <li><a href="events.html">🌍 Cultural Nights</a></li>
+        <li><a href="events.html">📚 Literary Events</a></li>
+        <li><a href="gallery.html">📸 Event Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>🤝 Connect With Us</h4>
+      <div style="line-height:2">
+        <p>📧 events@college.edu</p>
+        <p>📱 +1 (555) CULTURE</p>
+        <p>📍 Student Activity Center, Block A</p>
+        <p>🕒 Mon-Fri: 9AM-8PM</p>
+        <p>📱 Follow us on social media</p>
+        <div style="margin-top:1rem">
+          <span style="font-size:1.5rem">📘 📷 🐦 🎵</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container" style="font-size:.9rem;color:rgba(255,255,255,0.8);text-align:center;padding:1.5rem 0;border-top:1px solid rgba(255,255,255,0.2)">
+    © 2025 Campus Events & Culture Hub — Celebrating diversity, creativity, and student life. 🎉✨
+  </div>
+</footer>
+
+<!-- Email Subscription Popup -->
+<div id="emailPopup" class="popup-overlay">
+  <div class="popup-modal">
+    <div class="popup-header">
+      <h3>🎉 Stay Updated!</h3>
+      <button class="popup-close" aria-label="Close popup">&times;</button>
+    </div>
+    <div class="popup-content">
+      <div class="popup-icon">📧</div>
+      <p>Get exclusive updates about upcoming cultural events, festivals, and campus activities delivered to your inbox!</p>
+      <form id="emailSubscriptionForm" class="popup-form">
+        <div class="form-group">
+          <input type="email" 
+                 id="subscriberEmail" 
+                 placeholder="Enter your email address" 
+                 required 
+                 class="popup-input">
+          <button type="submit" class="popup-btn">
+            Subscribe to Updates
+          </button>
+        </div>
+        <div class="popup-benefits">
+          <div class="benefit-item">✨ First access to event tickets</div>
+          <div class="benefit-item">🎭 Exclusive behind-the-scenes content</div>
+          <div class="benefit-item">🎵 Early bird registration for workshops</div>
+        </div>
+      </form>
+    </div>
+    <div class="popup-footer">
+      <small>We respect your privacy. Unsubscribe anytime.</small>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
